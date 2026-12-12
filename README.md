@@ -1,0 +1,1 @@
+# cskpos-app-updates
